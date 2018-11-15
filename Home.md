@@ -1,6 +1,6 @@
 EJERCICIO DE MARKDOWN SOBRE **FINAL FANTASY TACTICS** 
 
-![](https://vignette4.wikia.nocookie.net/es.finalfantasy/images/8/89/Wiki-wordmark.png/revision/latest?cb=20170112202101)
+<center> ![](https://vignette4.wikia.nocookie.net/es.finalfantasy/images/8/89/Wiki-wordmark.png/revision/latest?cb=20170112202101) </center>
 
 Esta es la wiki sobre las profesiones que pueden tener los personajes en Final Fantasy Tactics.
 
