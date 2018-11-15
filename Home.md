@@ -4,8 +4,8 @@ EJERCICIO DE MARKDOWN SOBRE **FINAL FANTASY TACTICS**
 
 Esta es la wiki sobre las profesiones que pueden tener los personajes en Final Fantasy Tactics.
 
-[Ramas de trabajos](p2_Ramas_Trabajos)
+⋅⋅* [Ramas de trabajos](p2_Ramas_Trabajos)
 
-[Trabajos para personajes Humanos](p3_Humanos)
+⋅⋅* [Trabajos para personajes Humanos](p3_Humanos)
 
 _WIKI IN PROGRESS_
